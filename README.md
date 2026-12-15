@@ -34,7 +34,7 @@ App Android em Kotlin para agendar horário numa barbearia: o cliente cria a con
 
 1. Clone o repositório e abra a pasta no Android Studio.
 2. Crie um projeto no [Firebase](https://console.firebase.google.com/), ative o login por **E-mail/senha** e o **Cloud Firestore**, e registre um app Android com o pacote `com.danrley.barbershop`.
-3. Baixe o `google-services.json` do seu projeto e coloque em `app/`, substituindo o atual.
+3. Baixe o `google-services.json` do seu projeto e coloque em `app/` (o arquivo não vai para o repositório: está no `.gitignore`).
 4. Rode em um emulador ou celular.
 
 ## Estrutura
